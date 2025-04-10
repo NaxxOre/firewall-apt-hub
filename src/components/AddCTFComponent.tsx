@@ -41,7 +41,7 @@ const AddCTFComponent: React.FC<AddCTFComponentProps> = ({ closeModal }) => {
       // We'll combine the fields into a single content object
       const ctfData = {
         title: values.title,
-        type: 'combined',
+        type: "link" as "link" | "teamName" | "password", // Fixed type to be one of the allowed literals
         content: JSON.stringify({
           link: values.link,
           teamName: values.teamName,
